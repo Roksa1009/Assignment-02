@@ -1,0 +1,93 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #6a01a7;
+
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+.logo{
+  font-size: 30px;
+}
+
+.nav-links a {
+  color: rgb(236, 228, 238);
+  text-decoration: none;
+}
+.logo .white {
+  color: white;
+
+}
+.logo .purple{
+  color: rgb(170, 142, 156);
+}
+.capsule-btn{
+  padding: 3px 3px;
+  border-radius: 99px;
+background: linear-gradient(to left,#9e057d, #ff8b07);
+color: white;
+font-size: 15px;
+}
+.hero {
+  height: 100vh;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+  display: flex;
+  background-image:url(assets/hero-bg.png);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-buttons .capsule-btn {
+
+  display: inline flex;
+  gap: 15px;
+  padding: 10px 15px;
+  align-items: center;
+ font-size: 18px;
+background: ;
+
+}
+.hero-content{
+  text-align: center;
+  color: white;
+  justify-content: center;
+}
+
+  
+.btn-logo{
+width: 3px;
+height: 3px;
+
+}
+.about{
+  color: hsl(0, 24%, 87%);
+  gap: 2px;
+  justify-content: last baseline;
+  align-items: last baseline;
+}
+.apps {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+.feature-card {
+  display: grid;
+  
+  background: #2a1454;
+  padding: 30px;
+  border-radius: 20px;
+}
+
